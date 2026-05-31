@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quản lý Đồ án - BTTH/02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Quản lý Đồ Án Sinh Viên</h1>
+    <nav class="lang">EN | VI</nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Chào mừng đến với Đồ án tốt nghiệp</h2>
+    </section>
+
+    <section class="stats">
+      <div class="stat">Tổng số Đồ án<br><strong id="count-total">0</strong></div>
+      <div class="stat">Hoàn thành<br><strong id="count-done">0</strong></div>
+      <div class="stat">Đang làm<br><strong id="count-active">0</strong></div>
+    </section>
+
+    <section class="controls">
+      <input id="filter" placeholder="Filter by student or title...">
+      <div>
+        <button id="addBtn" class="btn primary">Thêm Đồ án</button>
+      </div>
+    </section>
+
+    <section class="table-wrap">
+      <table id="projectsTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Tiêu đề</th>
+            <th>Sinh viên</th>
+            <th>Email</th>
+            <th>Điện thoại</th>
+            <th>Giảng viên HD</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <header class="modal-header">
+        <h3>Thêm/Sửa Đồ án</h3>
+        <button id="closeModal" class="close">×</button>
+      </header>
+      <form id="projectForm" class="modal-body">
+        <label>Tiêu đề Đồ án <input name="title" required></label>
+        <label>Tên Sinh viên <input name="student" required></label>
+        <label>Email <input name="email" type="email"></label>
+        <label>Điện thoại <input name="phone"></label>
+        <label>Mật khẩu <input name="password" type="password"></label>
+        <label>Giảng viên HD
+          <select name="supervisor">
+            <option>TS. Trần B</option>
+            <option>TS. Lê D</option>
+            <option>TS. Nguyễn H</option>
+          </select>
+        </label>
+      </form>
+      <footer class="modal-footer">
+        <button id="cancelBtn" class="btn">Đóng</button>
+        <button id="saveBtn" class="btn primary">Lưu</button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
